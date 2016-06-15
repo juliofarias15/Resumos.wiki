@@ -4,4 +4,4 @@ Professor: José Alves Sousa
 Sumário
 
 Redmine
-https://github.com/juliofarias15/Resumos/wiki/REDMINE
+https://github.com/juliofarias15/Resumos/blob/master/README.md
